@@ -2,4 +2,4 @@ Hello, I'm **Dusk**! I previously went by the username **[Severnarch](https://gi
 
 There'll still be some platforms I go by the name **Severnarch**, typically because either changing the username on those are paid (e.g. [Roblox](https://www.roblox.com/users/173213651/profile)), or the platform itself is being a massive pain in the ass to change my username on (_cough_ [Discord](https://discord.com/) _cough_).
 
-_I've got a Discord server in the works! Its link will appear here once I've finished setting it up._
+I have a Discord server you can access by clicking [here](https://discord.gg/x7zs6TGWTd)! The server itself is primarily focused around Minecraft modding, or specifically my mods for Minecraft.
